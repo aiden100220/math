@@ -1,1 +1,20 @@
 # math
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Math Battle</title>
+</head>
+<body>
+  <h1>수학 배틀</h1>
+
+  <h2 id="question">문제</h2>
+
+  <input type="number" id="answer" placeholder="정답 입력">
+  <button onclick="checkAnswer()">제출</button>
+
+  <p id="result"></p>
+  <p>점수: <span id="score">0</span></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
